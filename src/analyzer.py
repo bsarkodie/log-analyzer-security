@@ -40,7 +40,7 @@ def analyze_log(file_path):
     with open(report_path, "w", encoding="utf-8") as report_file:
         report_file.write("\n".join(report_lines))
 
-    print("\n✅ Report saved to:", report_path)
+    print("\n✅ Report saved to: Logs", report_path)
 
 
 if __name__ == "__main__":
